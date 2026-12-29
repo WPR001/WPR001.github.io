@@ -83,6 +83,8 @@ projects:
   - id: robota-pd
     name: Robota-PD
     venue: Technical report 2026, with NVIDIA Research
+    video: robota-pd
+    caption: "Robota-PD in two minutes: the method, Robota-PD-Fast, Robota-PD-Lite and the results."
     text: "A student learns by pure RL next to a frozen teacher that holds a privilege. Compared with PEAR, <span class='nb'>Robota-PD-Fast</span> thinks in fewer tokens and <span class='nb'>Robota-PD-Lite</span> trains on less compute."
     stats:
       - value: "2.5×"
@@ -96,8 +98,6 @@ projects:
         url: https://robota-ai.github.io/robota-pd/assets/paper/robota-pd.pdf
       - label: Code
         url: https://github.com/robota-ai/robota
-      - label: Video
-        url: /videos/robota-pd.mp4
   - id: sleuthvlm
     name: SleuthVLM
     venue: Preprint 2026

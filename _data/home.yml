@@ -100,7 +100,7 @@ projects:
         url: https://github.com/robota-ai/robota
   - id: sleuthvlm
     name: SleuthVLM
-    venue: Preprint 2026
+    venue: Technical report 2026, with Ant Group
     video: sleuthvlm-demo
     caption: "Two LVOmniBench questions on 36- and 59-minute videos, replayed from logged trajectories."
     text: "A VLM that never hears the audio directly. Speech becomes a word-timed transcript, and the model sleuths the video with a few tools until the evidence decides."

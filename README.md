@@ -5,8 +5,9 @@ The homepage uses a custom responsive layout on the existing Jekyll / GitHub Pag
 To update the homepage:
 
 - `_pages/about.md`: introduction and page description.
-- `_data/home.yml`: current position, news, experience, education, and research interests.
+- `_data/home.yml`: research direction, news, projects, experience, and education. `from` / `to` place an entry on the time axis.
 - `_data/research.yml`: publications, author lists, venues, and available links. Use `conference` or `preprint` for the publication category; omit unavailable links.
+- `images/projects/` and `videos/`: the picture of each project card, the project demos, and the Robota-PD film.
 - `images/publications/`: figure screenshots (`.png`) and lightweight list previews (`.webp`). Each publication's `figure` entry records the figure number, PDF page, versioned source URL, caption, and alternative text. Click a preview to enlarge it; without JavaScript the link opens the PNG directly. The surgical segmentation figure comes from the authors' public preprint.
 - `_config.yml`: email, Google Scholar, GitHub username, and LinkedIn username.
 - `_layouts/home.html`, `assets/css/home.css`, `assets/js/home.js`: layout, styling, and publication filtering.

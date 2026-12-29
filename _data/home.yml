@@ -1,21 +1,15 @@
 # Homepage content. Dates are maintained here rather than in the layout.
-current_role:
-  company: Ant Group
-  role: Research Intern
-  since: Oct 2026
-
-tagline: "I teach multimodal models to understand long videos, and to do it efficiently."
-
-interests:
-  - Video understanding
-  - Multimodal LLMs
-  - Efficient reasoning
+# Research direction, the line under the name.
+direction: "Physical AI & Omni Video Agentic Understanding"
 
 news:
+  - date: Dec 2026
+    datetime: "2026-12"
+    text: 'Released <a href="https://robota-ai.github.io/robota-pd/"><strong>Robota-PD</strong></a> with NVIDIA Research: shorter thinking and faster training for robot-use agents, through privileged distillation.'
+    latest: true
   - date: Nov 2026
     datetime: "2026-11"
     text: 'Released <a href="https://wpr001.github.io/sleuthVLM/"><strong>SleuthVLM</strong></a>: the best average accuracy on four omni benchmarks and the top of the Video-MME-v2 leaderboard. The harness is open-sourced as <a href="https://github.com/WPR001/OpenOmniHarness">OpenOmniHarness</a>.'
-    latest: true
   - date: Oct 2026
     datetime: "2026-10"
     text: "Joined <strong>Ant Group</strong> as a Research Intern."
@@ -35,24 +29,39 @@ news:
     datetime: "2024-11"
     text: "Joined the VI Lab at Bristol as a PhD student."
 
+# from / to place an entry on the time axis (YYYY-MM, no "to" = still running).
 experience:
+  - company: NVIDIA Research
+    role: Research Collaboration · Robota project, core contributor
+    url: https://robota-ai.github.io/robota-pd/
+    period: Oct 2026 – Present
+    from: "2026-10"
+    monogram: N
+    logo: nvidia.svg
+    logo_height: 22
+    current: true
   - company: Ant Group
     role: Research Intern
-    period: Oct 2026 — Present
+    period: Oct 2026 – Present
+    from: "2026-10"
     monogram: A
     logo: antgroup.png
     logo_height: 30
     current: true
   - company: Memories.ai Research
     role: AI Research Scientist · Part-time
-    period: May 2025 — Oct 2026
+    period: May 2025 – Oct 2026
+    from: "2025-05"
+    to: "2026-10"
     location: USA
     monogram: M
     logo: memories.svg
     logo_height: 17
   - company: Toshiba Research Europe
     role: Research Intern
-    period: Jun 2024 — Sep 2024
+    period: Jun 2024 – Sep 2024
+    from: "2024-06"
+    to: "2024-09"
     location: UK
     monogram: T
     logo: toshiba.svg
@@ -62,20 +71,39 @@ education:
   university: University of Bristol
   logo: bristol.png
   degree: PhD in Computer Science
-  period: Oct 2024 — Present
+  period: Oct 2024 – Present
+  from: "2024-10"
   location: United Kingdom
   advisor: Prof. Shawn Shen
   advisor_url: https://shawnshenjx.github.io/
 
-# Demo videos. Files live in /videos/ as <file>.mp4 and <file>-poster.jpg.
-demos:
+# Projects, all shown at the same size. The picture is images/projects/<id>.webp.
+# video: a demo in /videos/<video>.mp4 that opens when the picture is clicked. The first link is the project's page.
+projects:
+  - id: robota-pd
+    name: Robota-PD
+    venue: Technical report 2026, with NVIDIA Research
+    text: "A student learns by pure RL next to a frozen teacher that holds a privilege. Compared with PEAR, <span class='nb'>Robota-PD-Fast</span> thinks in fewer tokens and <span class='nb'>Robota-PD-Lite</span> trains on less compute."
+    stats:
+      - value: "2.5×"
+        label: fewer thinking tokens per turn
+      - value: ">2.7×"
+        label: less training compute
+    links:
+      - label: Project
+        url: https://robota-ai.github.io/robota-pd/
+      - label: Paper
+        url: https://robota-ai.github.io/robota-pd/assets/paper/robota-pd.pdf
+      - label: Code
+        url: https://github.com/robota-ai/robota
+      - label: Video
+        url: /videos/robota-pd.mp4
   - id: sleuthvlm
     name: SleuthVLM
-    file: sleuthvlm-demo
-    venue: Preprint · 2026
-    title: "Do We Really Need Audio-in-Video for Omni Video Understanding?"
-    text: "A VLM that never hears the audio directly. Speech becomes a word-timed transcript, and the model sleuths the video with a few tools until the evidence decides."
+    venue: Preprint 2026
+    video: sleuthvlm-demo
     caption: "Two LVOmniBench questions on 36- and 59-minute videos, replayed from logged trajectories."
+    text: "A VLM that never hears the audio directly. Speech becomes a word-timed transcript, and the model sleuths the video with a few tools until the evidence decides."
     stats:
       - value: "75.0%"
         label: best average on four omni benchmarks
@@ -90,11 +118,10 @@ demos:
         url: https://github.com/WPR001/OpenOmniHarness
   - id: marc
     name: MARC
-    file: marc-demo
     venue: ICLR 2026
-    title: "Memory-Augmented RL Token Compression for Efficient Video Understanding"
-    text: "Retrieve, then compress. MARC keeps near-baseline accuracy with the visual tokens of a single frame, so answers arrive sooner."
+    video: marc-demo
     caption: "MARC and Qwen2.5-VL-3B answering the same questions side by side."
+    text: "Retrieve, then compress. MARC keeps near-baseline accuracy with the visual tokens of a single frame, so answers arrive sooner."
     stats:
       - value: "95%"
         label: fewer visual tokens

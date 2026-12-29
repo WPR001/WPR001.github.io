@@ -1,6 +1,33 @@
 # Only add links that are available. Missing code/project links are omitted.
-- title: "SleuthVLM: Do We Really Need Audio-in-Video for Omni Video Understanding?"
+# A trailing * on an author marks equal contribution, † the corresponding author; "note" explains the marks below the list.
+# A figure without number and page is described by its label alone.
+- title: "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation"
   featured: true
+  figure:
+    name: Robota-PD
+    file: robota-pd-method
+    number: 2
+    page: 4
+    width: 900
+    height: 528
+    label: Frozen-teacher dual-branch privileged distillation
+    alt: "Robota-PD training: a frozen teacher with a privilege and a student roll out from the same start, the student is scored with task, perceptual, and trajectory rewards, a Boost raises the advantage of a success when all teacher rollouts fail, and only the student is updated."
+    source: https://robota-ai.github.io/robota-pd/assets/paper/robota-pd.pdf#page=4
+  authors: [Peiran Wu*, Yunze Liu*, Jing Wang, Haonan Ge, Yuchao Gu, Jin Cao, Yunong Liu, Zhuoyang Zhang, Wenkun He, Yecheng Wu, Dantong Niu, Zhen Dong, Yuke Zhu, Linxi "Jim" Fan, Song Han, Han Cai†]
+  note: "* Equal contribution, † Corresponding author"
+  year: 2026
+  venue: Technical report
+  category: preprint
+  links:
+    - label: Paper
+      url: https://robota-ai.github.io/robota-pd/assets/paper/robota-pd.pdf
+    - label: Project
+      url: https://robota-ai.github.io/robota-pd/
+    - label: Code
+      url: https://github.com/robota-ai/robota
+    - label: Video
+      url: /videos/robota-pd.mp4
+- title: "SleuthVLM: Do We Really Need Audio-in-Video for Omni Video Understanding?"
   summary: "A VLM that never hears the audio directly achieves the best average accuracy on four omni benchmarks and tops the Video-MME-v2 leaderboard."
   figure:
     name: SleuthVLM

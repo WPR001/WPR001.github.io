@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Peiran Wu"
 title_separator          : "-"
 name                     : &name "Peiran Wu"
-description              : &description "PhD student at the University of Bristol and Research Intern at Ant Group. Video understanding, multimodal LLMs, and efficient reasoning."
+description              : &description "PhD student at the University of Bristol and Research Intern at Ant Group. Physical AI and omni video agentic understanding."
 url                      : https://wpr001.github.io # the base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "WPR001/WPR001.github.io"

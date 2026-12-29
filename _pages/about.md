@@ -1,8 +1,8 @@
 ---
 layout: home
 permalink: /
-title: "Peiran Wu · AI Research"
-description: "Peiran (Allen) Wu is a PhD student at the University of Bristol and a Research Intern at Ant Group, working on video understanding, multimodal large language models, and efficient multimodal reasoning."
+title: "Peiran Wu · Physical AI & Omni Video Agentic Understanding"
+description: "Peiran (Allen) Wu is a PhD student at the University of Bristol, a Research Intern at Ant Group, and a core contributor to the Robota project with NVIDIA Research. Research on Physical AI and omni video agentic understanding."
 redirect_from:
   - /about/
   - /about.html
@@ -10,6 +10,6 @@ redirect_from:
 
 I am a PhD student in Computer Science at the [University of Bristol](https://www.bristol.ac.uk/), supervised by [Prof. Shawn Shen](https://shawnshenjx.github.io/).
 
-My research focuses on **video understanding**, **multimodal large language models**, and **efficient multimodal reasoning**.
+I build multimodal agents that search long videos with tools, and robot-use agents that see, think and act.
 
-I am currently a **Research Intern at Ant Group**. Previously, I worked at Memories.ai Research and Toshiba Research Europe.
+I am a **Research Intern at Ant Group** and a **core contributor to Robota**, a research collaboration with NVIDIA Research. Previously, I worked at Memories.ai Research and Toshiba Research Europe.
